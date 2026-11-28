@@ -1,0 +1,53 @@
+{
+  "target": {
+    "url": "http://127.0.0.1:5173",
+    "serve": {
+      "dir": "demo",
+      "port": 5173,
+      "portMax": 5183
+    }
+  },
+  "browser": {
+    "executable": "",
+    "headless": true,
+    "playwrightPath": "",
+    "args": [
+      "--no-sandbox",
+      "--disable-gpu",
+      "--font-render-hinting=none"
+    ]
+  },
+  "shots": {
+    "outDir": "shots",
+    "viewports": [
+      {
+        "name": "mobile",
+        "width": 390,
+        "height": 844
+      },
+      {
+        "name": "tablet",
+        "width": 768,
+        "height": 1024
+      },
+      {
+        "name": "desktop",
+        "width": 1440,
+        "height": 900
+      }
+    ],
+    "fullPage": true,
+    "colorScheme": "light",
+    "deviceScaleFactor": 1,
+    "locale": "en-US",
+    "settleMs": 800,
+    "maxFullPageHeight": 16000
+  },
+  "compare": {
+    "pixelTolerance": 8,
+    "maxDiffRatio": 0.001
+  },
+  "auth": {
+    "storageState": null
+  }
+}

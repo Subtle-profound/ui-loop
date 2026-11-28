@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>成员管理 · ui-loop demo</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <h1>成员管理</h1>
+      <p class="sub">3 位成员 · 1 份待处理邀请</p>
+    </div>
+    <div class="actions">
+      <button class="btn" id="toggleEmpty" type="button">切换空态</button>
+      <button class="btn primary" type="button">邀请成员</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="toolbar" aria-label="筛选">
+      <span class="chip chip-active">全部</span>
+      <span class="chip">已激活</span>
+      <span class="chip">待邀请</span>
+      <span class="spacer"></span>
+      <span class="counter">共 <b id="total">3</b> 条</span>
+    </section>
+
+    <section id="list" class="list" aria-label="成员列表"></section>
+
+    <section id="empty" class="empty" hidden>
+      <div class="empty-icon" aria-hidden="true">◍</div>
+      <h2>还没有成员</h2>
+      <p class="muted">邀请同事加入后，他们会出现在这里。</p>
+    </section>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>

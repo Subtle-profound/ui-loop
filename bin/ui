@@ -1,0 +1,4 @@
+#!/usr/bin/env sh
+# ui-loop launcher (macOS / Linux)
+HERE=$(cd "$(dirname "$0")/.." && pwd)
+exec node "$HERE/run.mjs" "$@"
