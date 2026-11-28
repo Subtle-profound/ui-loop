@@ -1,5 +1,7 @@
 # ui-loop
 
+**English** · 中文阅读版见 [README.zh-CN.md](./README.zh-CN.md)
+
 One command, and an agent can actually *see* the UI it just built.
 
 Zero dependencies: no `npm install`, no bundled browser download, no build step. It drives a Playwright-compatible API through a single file, launches the Chromium/Edge you already have, and gives you screenshots plus machine-readable render metrics.

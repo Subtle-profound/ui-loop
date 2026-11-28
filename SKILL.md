@@ -12,6 +12,8 @@ argument-hint: "[shot|serve|login|diff|loop] [args]"
 
 # ui-loop: make the agent actually look
 
+**English** · 中文阅读版见 [SKILL.zh-CN.md](./SKILL.zh-CN.md)
+
 One command, any directory: `ui <subcommand>`. Nothing to install — it reuses an existing `playwright-core` and the local browser.
 
 ## When to use it
