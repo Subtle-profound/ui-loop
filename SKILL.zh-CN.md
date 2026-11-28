@@ -14,6 +14,22 @@ description: ui-loop 的中文阅读副本（不用于安装）。真正生效�
 - 用户问界面长什么样、是不是坏了、"帮我看看渲染结果"。
 - 任何 `.html/.css/.js/.tsx/.vue` 改动，在声明"改好了"之前。没截图就不算改完。
 
+## 触发词
+
+按用户真实意图分组。命中任意一条，就先跑 `ui shot`，不要靠读源码猜。
+
+| 意图 | 中文说法 | English |
+|---|---|---|
+| **要看** | 截个图、截张图、出个图、给我看看、打开看看、长什么样、什么样子、渲染出来、看看效果、跑起来看看、实际效果 | screenshot, capture the page, show me the page, let me see it, what does it look like, how does it render |
+| **验证改动** | 改完看看、改完了给我看、验证一下界面、验证一下样式、确认改好了、到底有没有生效、UI 改完验证 | verify the UI, check the layout, confirm the change, did it land |
+| **发现问题** | 界面崩了、样式乱了、错位、对不齐、没对齐、挤在一起、重叠、溢出、撑破了、横向滚动条、文字被截、点击区域太小、间距不对、排版乱了 | broken, looks off, misaligned, overlapping, overflowing, text cut off, too small to click |
+| **对照** | 前后对比、对比一下、差异对比、像素对比、视觉回归、回归测试、截图对比 | before and after, visual diff, pixel diff, visual regression |
+| **视口** | 手机上看、手机端看看、移动端看看、小屏看看、窄屏看看、响应式、自适应、平板看看 | responsive, mobile view, tablet view, narrow screen |
+| **登录态** | 登录后看看、登录态截图、后台页面截图、需要登录的页面 | logged-in screenshot, behind auth, admin page screenshot |
+| **交付** | 出张给 PR 用的图、给 README 配图、各状态都截一张 | screenshot for the PR/README, capture the states |
+
+不触发的场景：纯逻辑 / 数据 / API / 配置改动且没有视觉面；已有堆栈能直接定位的问题。
+
 ## 命令
 
 ```bash

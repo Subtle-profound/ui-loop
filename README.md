@@ -21,6 +21,22 @@ That writes three viewports (390 / 768 / 1440) into `shots/look/` and prints one
 
 A model that only reads source code will confidently claim a layout is fixed. This gives it eyes: it can look at the render, detect horizontal overflow, find tap targets under 24px, catch truncation and console errors, and prove a change moved the pixels it was supposed to move.
 
+## Triggers
+
+Any of these means "go look at the render" — run `ui shot` instead of reasoning about the source.
+
+| Intent | Say it like |
+|---|---|
+| See it | screenshot, take a screenshot, capture the page, show me the page, let me see it, what does it look like, how does it render, look at the UI |
+| Verify a change | verify the UI, check the layout, confirm the change, did it land, does it look right |
+| Something is wrong | it's broken, looks off, misaligned, overlapping, overflowing, horizontal scrollbar, text cut off, too small to click, spacing is wrong |
+| Compare | before and after, visual diff, pixel diff, visual regression, screenshot diff |
+| Viewport | responsive, mobile view, tablet view, narrow screen, phone width |
+| Behind auth | logged-in screenshot, behind auth, admin page screenshot |
+| Deliverable | screenshot for the PR, screenshot for the README, capture the states |
+
+中文触发词覆盖在同一份 `SKILL.md` 的 description 里（截个图 / 看看界面 / 样式乱了 / 前后对比 / 移动端看看 / 登录后看看 …）。
+
 ## Subcommands
 
 | Command | What it does |
